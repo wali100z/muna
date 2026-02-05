@@ -1,0 +1,68 @@
+.animatedFood {
+  padding: 6rem 0 5rem;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+/* Quiet editorial label */
+.label {
+  display: block;
+  margin-left: 8rem;
+  margin-bottom: 2rem;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8a8a8a;
+}
+
+/* Slider */
+.slider {
+  display: flex;
+  gap: 4rem;
+  width: max-content;
+  animation: glide 45s linear infinite;
+  padding-left: 8rem;
+}
+
+/* Images treated like gallery prints */
+.slider img {
+  width: 300px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 4px;
+  filter: grayscale(0.15) contrast(1.05);
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+/* Interaction stays subtle */
+.slider img:hover {
+  transform: scale(1.03);
+  filter: grayscale(0) contrast(1.1);
+}
+
+/* Ultra-slow, calm movement */
+@keyframes glide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .label {
+    margin-left: 2rem;
+  }
+
+  .slider {
+    padding-left: 2rem;
+    gap: 2rem;
+  }
+
+  .slider img {
+    width: 220px;
+    height: 320px;
+  }
+}

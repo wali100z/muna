@@ -1,0 +1,24 @@
+.contact {
+  padding: 40px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  background-color: #222;
+  color: white;
+  border: none;
+}

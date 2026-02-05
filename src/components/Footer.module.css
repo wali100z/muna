@@ -1,0 +1,81 @@
+.footer {
+  background-color: #f6f4f1; /* warm stone */
+  color: #1c1c1c;
+  padding: 5rem 8rem 2.5rem;
+}
+
+/* Top section */
+.top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 3rem;
+}
+
+.brand h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.brand p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* Links */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.links a {
+  font-size: 0.9rem;
+  color: #1c1c1c;
+  text-decoration: none;
+  width: fit-content;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.links a:hover {
+  border-color: #1c1c1c;
+}
+
+/* Contact */
+.contact p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0;
+  color: #444;
+}
+
+/* Bottom section */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #777;
+  border-top: 1px solid #ddd;
+  padding-top: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer {
+    padding: 4rem 2rem 2rem;
+  }
+
+  .top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}

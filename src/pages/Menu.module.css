@@ -1,0 +1,159 @@
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* Grid for menu items */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* Individual card */
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+.image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Card content */
+.card h3 {
+  font-size: 1.3rem;
+  color: #222;
+  margin: 15px 0 5px;
+  text-align: center;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Quantity controls */
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.controls button,
+.qtyInput {
+  padding: 6px 12px;
+  font-size: 1rem;
+}
+
+.plusBtn,
+.minusBtn {
+  background-color: #ff7f50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.plusBtn:hover,
+.minusBtn:hover {
+  background-color: #ff6333;
+}
+
+.addBtn {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 6px 14px;
+}
+
+.addBtn:hover {
+  background-color: #218838;
+}
+
+.quantity button:hover {
+  background-color: #ff6333;
+}
+
+.quantity span {
+  min-width: 30px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Add to Cart button */
+.quantity button:last-child {
+  background-color: #28a745;
+}
+
+.quantity button:last-child:hover {
+  background-color: #218838;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 2rem;
+  }
+
+  .card h3 {
+    font-size: 1.1rem;
+  }
+
+  .quantity button {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quantity {
+    flex-direction: column;
+  }
+
+  .quantity button:last-child {
+    width: 100%;
+  }
+}

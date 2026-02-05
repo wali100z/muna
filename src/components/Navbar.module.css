@@ -1,0 +1,93 @@
+.header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ececec;
+}
+
+.nav {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.8rem 8rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+/* Brand */
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #1c1c1c;
+  text-decoration: none;
+}
+
+/* Center links */
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.links a {
+  font-size: 0.95rem;
+  color: #1c1c1c;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Underline on hover */
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background-color: #1c1c1c;
+  transition: width 0.3s ease;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+/* Auth section */
+.auth {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.auth a {
+  font-size: 0.9rem;
+  color: #1c1c1c;
+  text-decoration: none;
+}
+
+/* Subtle signup emphasis */
+.signup {
+  border-bottom: 1px solid currentColor;
+}
+
+/* Logout button styled as text */
+.auth button {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.9rem;
+  color: #1c1c1c;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .nav {
+    padding: 1.5rem 2rem;
+    grid-template-columns: 1fr auto;
+    row-gap: 1.5rem;
+  }
+
+  .links {
+    display: none; /* mobile menu later if needed */
+  }
+}

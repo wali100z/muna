@@ -1,0 +1,60 @@
+{
+  "Starters": [
+    { "name": "Sambusa Beef", "price": 3.25 },
+    { "name": "Sambusa Veg", "price": 3.0 },
+    { "name": "Malawax Rolls", "price": 3.5 },
+    { "name": "Bajiye", "price": 3.25 },
+    { "name": "Halwa Pieces", "price": 3.0 }
+  ],
+  "Mains": [
+    { "name": "Bariis Iskukaris", "price": 10 },
+    { "name": "Bariis & Hilib Ari", "price": 14 },
+    { "name": "Suqaar", "price": 12 },
+    { "name": "Baasto Somali", "price": 11 },
+    { "name": "Canjeero & Maraq", "price": 8 },
+    { "name": "Muufo & Suugo", "price": 9 },
+    { "name": "Hilib Digaag", "price": 13 },
+    { "name": "Kalluun Shiilan", "price": 15 },
+    { "name": "Hilib Ari Duban", "price": 16 },
+    { "name": "Bariis & Kalluun", "price": 14 }
+  ],
+  "Wraps & Burgers": [
+    { "name": "Hilib Ari Wrap", "price": 6.5 },
+    { "name": "Chicken Wrap Somali Style", "price": 6.0 },
+    { "name": "Sambusa Burger", "price": 5.9 },
+    { "name": "Vegetable Wrap", "price": 5.5 },
+    { "name": "Beanie Burger", "price": 5.9 }
+  ],
+  "Sharing": [
+    { "name": "Boneless Ari Platter", "price": 20.3 },
+    { "name": "Wing Platter", "price": 15.5 },
+    { "name": "Family Platter", "price": 38.25 },
+    { "name": "Mixed Snack Platter", "price": 18.0 }
+  ],
+  "Sides": [
+    { "name": "Spicy Rice Somali Style", "price": 2.3 },
+    { "name": "Coleslaw", "price": 2.3 },
+    { "name": "Garlic Bread", "price": 2.3 },
+    { "name": "PERi-Salted Chips", "price": 2.3 },
+    { "name": "Long Stem Broccoli", "price": 2.3 }
+  ],
+  "Drinks": [
+    { "name": "Shaah Somali", "price": 2.0 },
+    { "name": "Shaah Caano", "price": 3.0 },
+    { "name": "Qaxwo", "price": 2.0 },
+    { "name": "Caano Geel", "price": 4.0 },
+    { "name": "Caano Lo'", "price": 3.0 },
+    { "name": "Cambe Juice", "price": 4.0 },
+    { "name": "Liin Juice", "price": 3.0 },
+    { "name": "Tufaax Juice", "price": 3.0 },
+    { "name": "Qare", "price": 2.0 },
+    { "name": "Biyo Qabow", "price": 1.0 }
+  ],
+  "Desserts": [
+    { "name": "Halwa Cake", "price": 4.15 },
+    { "name": "Cambuulo Cake", "price": 4.15 },
+    { "name": "Malawax Dessert", "price": 4.15 },
+    { "name": "Sweet Sambusa", "price": 3.95 },
+    { "name": "White Choc & Raspberry Cheesecake Somali Style", "price": 4.15 }
+  ]
+}
